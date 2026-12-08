@@ -31,9 +31,9 @@ signal = int(input("How many bars do you have? ")) # out of 5 bars
 
 if signal == 0:
     print("50% off, sorry about the Wi-Fi!")
-elif signal == 1 or signal == 2:
+elif signal <= 2:
     print("25% off")
-elif signal == 3 or signal == 4:
+elif signal <= 4:
     print("10% off")
 else:
     print("Full bars, no discount today!")
