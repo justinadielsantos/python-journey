@@ -61,8 +61,6 @@ while round_num <= ROUNDS:
     elif user_input == "quit":
         print("quitterrrrrrr")
         break
-    elif user_input == word:
-        print("Correct")
     else:
         print(f"Sorry, the word was {word}")
 
